@@ -1,0 +1,34 @@
+<h2>Employee Management</h2>
+
+<button (click)="showEmployees = !showEmployees">
+  Toggle Employees
+</button>
+
+<!-- *ngIf -->
+<div *ngIf="showEmployees">
+
+  <h3>Employee List</h3>
+
+  <!-- *ngFor -->
+  <div *ngFor="let emp of employees">
+
+    <p>Name: {{ emp.name }}</p>
+    <p>Department: {{ emp.department }}</p>
+
+    <!-- *ngSwitch -->
+    <div [ngSwitch]="emp.department">
+
+      <p *ngSwitchCase="'IT'">Designation: Developer</p>
+
+      <p *ngSwitchCase="'HR'">Designation: HR Executive</p>
+
+      <p *ngSwitchCase="'Finance'">Designation: Accountant</p>
+
+      <p *ngSwitchDefault>Designation: Employee</p>
+
+    </div>
+
+    <hr>
+
+  </div>
+</div>

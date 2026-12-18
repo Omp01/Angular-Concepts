@@ -1,11 +1,11 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
+import { DirectivesComponent } from './practicals/directives/directives';
 
 @Component({
-  imports: [],
   selector: 'app-root',
-  styleUrl: './app.css',
-  templateUrl: './app.html',
+  standalone: true,
+  imports: [DirectivesComponent],
+  templateUrl: './app.html'
 })
 export class App {
-  protected readonly title = signal('interpolation');
 }
