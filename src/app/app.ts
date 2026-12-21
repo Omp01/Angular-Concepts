@@ -1,10 +1,10 @@
 import { Component } from '@angular/core';
-import { ParentComponent } from './practicals/viewchild/parent/parent';
+import { EmployeeServiceComponent } from './practicals/employee-service';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [ParentComponent],
+  imports: [EmployeeServiceComponent],
   templateUrl: './app.html'
 })
 export class AppComponent {}
