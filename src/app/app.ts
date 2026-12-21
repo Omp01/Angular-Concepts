@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { ParentComponent } from './practicals/input-output/parent/parent';
+import { ParentComponent } from './practicals/viewchild/parent/parent';
 
 @Component({
   selector: 'app-root',
