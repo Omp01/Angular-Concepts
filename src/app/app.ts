@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { EmployeeServiceComponent } from './practicals/employee-service';
+import { EmployeeServiceComponent } from './practicals/services/employee-service';
 
 @Component({
   selector: 'app-root',
