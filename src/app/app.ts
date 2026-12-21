@@ -1,10 +1,14 @@
 import { Component } from '@angular/core';
-import { EmployeeServiceComponent } from './practicals/services/employee-service';
+import { EmployeeListComponent } from './practicals/dependency-injection/employee-list/employee-list';
+import { EmployeeCountComponent } from './practicals/dependency-injection/employee-count/employee-count';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [EmployeeServiceComponent],
+  imports: [
+    EmployeeListComponent,
+    EmployeeCountComponent
+  ],
   templateUrl: './app.html'
 })
 export class AppComponent {}
