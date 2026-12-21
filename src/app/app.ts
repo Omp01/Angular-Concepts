@@ -1,10 +1,10 @@
 import { Component } from '@angular/core';
-import { CustomDirectivesComponent } from './practicals/custom-directives/custom-directives';
+import { ParentComponent } from './practicals/input-output/parent/parent';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [CustomDirectivesComponent],
+  imports: [ParentComponent],
   templateUrl: './app.html'
 })
 export class AppComponent {}

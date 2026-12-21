@@ -1,0 +1,13 @@
+<h2>Parent Component</h2>
+
+<app-child
+  [employeeName]="employeeName"
+  [department]="department"
+  (employeeSelected)="onEmployeeSelected($event)">
+</app-child>
+
+<hr>
+
+<h3>Parent Received:</h3>
+
+<p>{{ selectedEmployee }}</p>
