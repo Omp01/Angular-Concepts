@@ -1,14 +1,10 @@
 import { Component } from '@angular/core';
-import { EmployeeListComponent } from './practicals/dependency-injection/employee-list/employee-list';
-import { EmployeeCountComponent } from './practicals/dependency-injection/employee-count/employee-count';
+import { LifecycleHooksComponent } from './practicals/lifecycle-hooks/lifecycle-hooks';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [
-    EmployeeListComponent,
-    EmployeeCountComponent
-  ],
+  imports: [LifecycleHooksComponent],
   templateUrl: './app.html'
 })
 export class AppComponent {}
